@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+
+  <!-- 💕 CSS HERE -->
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Georgia', serif;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    .letter {
+      margin: 20px 0;
+      font-size: 16px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      position: relative;
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #ccc;
+      position: relative;
+    }
+
+    #response {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ff4d6d;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Hi my KAIFFFFUUU 💕</h1>
+
+    <p class="letter">
+      Every day with you feels like my favorite place to be.
+      You make my world brighter just by being in it.
+    </p>
+
+    <h2>Will you be my Valentine? 💌</h2>
+
+    <div class="buttons">
+      <button class="yes" onclick="yes()">Yes 💖</button>
+      <button id="no" onmouseover="moveNo()">No 🙃</button>
+    </div>
+
+    <p id="response"></p>
+  </div>
+
+  <!-- ✨ script.js -->
+  <script>
+    function yes() {
+      document.getElementById("response").innerText =
+        "YAY!!! I love you forever 💘🥰";
+    }
+
+    function moveNo() {
+      const no = document.getElementById("no");
+      no.style.position = "absolute";
+      no.style.left = Math.random() * 80 + "%";
+      no.style.top = Math.random() * 80 + "%";
+    }
+  </script>
+
+</body>
+</html>
